@@ -1,16 +1,16 @@
 # HorizonModLab · .hmod
 
-**Horizon Stable · 2026-12-13 · `7ec3f5b` · Minecraft 26.3 · [Тестовые сборки / Pre-releases](https://github.com/HorizonModLab/hmod-releases/releases/tag/mc26.3-r3)**
+**Horizon Stable · 2026-12-13 · `7ec3f5b` · Minecraft 26.3 · [Тестовые сборки / Pre-releases](https://github.com/HorizonModLab/hmod-releases/releases/tag/mc26.3-r4)**
 
 Скачай нужные файлы по отдельности. Номер версии ведёт к описанию выпуска и ZIP с инструкцией.
 
 | Мод / Source | Версия / Version | Скачать / Download |
 |---|---|---|
-| [Iron Chests](https://github.com/HorizonModLab/iron-chests-horizon) | [0.4.4](https://github.com/HorizonModLab/iron-chests-horizon/releases/tag/v0.4.4) | [`iron_chests.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r3/iron_chests.hmod) |
-| [Baggage](https://github.com/HorizonModLab/baggage-horizon) | [0.1.4](https://github.com/HorizonModLab/baggage-horizon/releases/tag/v0.1.4) | [`baggage_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r3/baggage_horizon.hmod) |
-| [JEI](https://github.com/HorizonModLab/jei-horizon) | [0.2.2](https://github.com/HorizonModLab/jei-horizon/releases/tag/v0.2.2) | [`jei_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r3/jei_horizon.hmod) |
-| [Cobble](https://github.com/HorizonModLab/cobble-horizon) | [0.1.2](https://github.com/HorizonModLab/cobble-horizon/releases/tag/v0.1.2) | [`cobble_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r3/cobble_horizon.hmod) |
-| [Twilight](https://github.com/HorizonModLab/twilight-horizon) | [0.8.3](https://github.com/HorizonModLab/twilight-horizon/releases/tag/v0.8.3) | [`twilight_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r3/twilight_horizon.hmod) |
+| [Iron Chests](https://github.com/HorizonModLab/iron-chests-horizon) | [0.4.5](https://github.com/HorizonModLab/iron-chests-horizon/releases/tag/v0.4.5) | [`iron_chests.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r4/iron_chests.hmod) |
+| [Baggage](https://github.com/HorizonModLab/baggage-horizon) | [0.1.5](https://github.com/HorizonModLab/baggage-horizon/releases/tag/v0.1.5) | [`baggage_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r4/baggage_horizon.hmod) |
+| [JEI](https://github.com/HorizonModLab/jei-horizon) | [0.2.3](https://github.com/HorizonModLab/jei-horizon/releases/tag/v0.2.3) | [`jei_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r4/jei_horizon.hmod) |
+| [Cobble](https://github.com/HorizonModLab/cobble-horizon) | [0.1.3](https://github.com/HorizonModLab/cobble-horizon/releases/tag/v0.1.3) | [`cobble_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r4/cobble_horizon.hmod) |
+| [Twilight](https://github.com/HorizonModLab/twilight-horizon) | [0.8.4](https://github.com/HorizonModLab/twilight-horizon/releases/tag/v0.8.4) | [`twilight_horizon.hmod`](https://github.com/HorizonModLab/hmod-releases/releases/download/mc26.3-r4/twilight_horizon.hmod) |
 
 [SHA-256](SHA256SUMS) · [Инструкции и поддержка](https://github.com/HorizonModLab/horizon-mods/blob/main/README.ru.md) · [Catalog](https://github.com/HorizonModLab/horizon-mods)
 
